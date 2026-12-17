@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+
+  <title>Nilay Shrivastava | MCA Candidate, QA &amp; AI Testing, Python &amp; Web Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Nilay Shrivastava — MCA candidate at Parul University, former ICICI Bank iMobile Pay QA &amp; AI Testing Intern, and builder of MediPulse AI and ApexExpense."
+  />
+  <meta
+    name="keywords"
+    content="Nilay Shrivastava, Portfolio, MCA, Software Testing, AI Testing, Python, PyTorch, Web Development, MediPulse AI, ApexExpense, ICICI Bank"
+  />
+  <meta name="author" content="Nilay Shrivastava" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nilay Shrivastava — Portfolio" />
+  <meta
+    property="og:description"
+    content="MCA candidate, ex-ICICI Bank iMobile Pay Intern (QA &amp; AI Testing), and developer building clinical AI triage tools and personal finance analytics."
+  />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Nilay Shrivastava — Portfolio" />
+  <meta
+    name="twitter:description"
+    content="MCA candidate, ex-ICICI Bank iMobile Pay Intern, and Python/Web developer."
+  />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+
+  <script>
+    // Apply saved or system color theme before first paint to prevent theme flash
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Nilay Shrivastava",
+      "email": "mailto:shrivastavanilay4@gmail.com",
+      "telephone": "+918233374888",
+      "sameAs": [
+        "https://www.linkedin.com/in/nilay-shrivastava-35b362222",
+        "https://github.com/Nilay161101"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Parul University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "St. Xavier's College, Jaipur"
+        }
+      ],
+      "knowsAbout": [
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "SQL",
+        "PyTorch",
+        "NumPy",
+        "Pandas",
+        "Software Testing",
+        "AI Chatbot Testing",
+        "Network Security"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Nilay Shrivastava Home">
+        <span class="brand-mark" aria-hidden="true">NS</span>
+        <span class="brand-text">Nilay Shrivastava</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Toggle dark/light theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-sm btn-primary desktop-cta" href="#contact">Hire / Connect</a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet Drawer Navigation -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="about">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>MCA Candidate &bull; Vadodara / Jaipur, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="gradient-text">Nilay Shrivastava</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            Software &amp; AI Builder with hands-on fintech QA experience at <strong>ICICI Bank (iMobile Pay)</strong>.
+            Currently pursuing my <strong>Master of Computer Applications (MCA)</strong> at Parul University while
+            building client-side AI decision support and data analytics applications.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/Nilay161101" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/nilay-shrivastava-35b362222" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <button type="button" class="btn btn-ghost" id="print-resume-btn" title="Print or Save Portfolio as PDF">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              <span>Print / PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Profile Snapshot Card -->
+        <aside class="hero-card" aria-label="Developer Summary Card">
+          <div class="code-card-header">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="mono-label">nilay.profile.json</span>
+          </div>
+          <div class="code-card-body">
+            <dl class="profile-metrics">
+              <div class="metric-row">
+                <dt>Experience</dt>
+                <dd>18 Months @ ICICI Bank (Internship)</dd>
+              </div>
+              <div class="metric-row">
+                <dt>Product Tested</dt>
+                <dd>iMobile Pay Digital Banking App</dd>
+              </div>
+              <div class="metric-row">
+                <dt>Core Focus</dt>
+                <dd>QA &amp; AI Testing, Python, Web Apps</dd>
+              </div>
+              <div class="metric-row">
+                <dt>Current Degree</dt>
+                <dd>MCA (Expected Aug 2027)</dd>
+              </div>
+              <div class="metric-row">
+                <dt>Security Cert</dt>
+                <dd>ICSI CNSS Specialist</dd>
+              </div>
+            </dl>
+            <div class="quick-contact-strip">
+              <a href="mailto:shrivastavanilay4@gmail.com">shrivastavanilay4@gmail.com</a>
+              <a href="tel:+918233374888">+91 8233374888</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Work Experience</span>
+          <h2>Industry Experience</h2>
+          <p class="section-desc">
+            Hands-on quality engineering, workflow validation, and AI chatbot testing in production digital banking.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-card reveal">
+            <div class="card-top">
+              <div>
+                <div class="badge-row">
+                  <span class="badge badge-accent">Internship</span>
+                  <span class="badge">Digital Banking</span>
+                </div>
+                <h3>ICICI Bank &mdash; iMobile Pay Digital Banking Application</h3>
+              </div>
+              <time class="period">March 2024 &ndash; August 2025</time>
+            </div>
+
+            <div class="experience-pillars">
+              <div class="pillar">
+                <h4>Functional &amp; Regression Testing</h4>
+                <p>
+                  Tested different iMobile Pay features and workflows including transaction processes and user
+                  interactions to check functionality, usability, and consistency across the application.
+                </p>
+              </div>
+              <div class="pillar">
+                <h4>Defect Management &amp; AI Testing</h4>
+                <p>
+                  Identified and documented software issues, followed up on bug fixes, and tested AI chatbot
+                  responses, intent recognition, and automation workflows using <strong>Python</strong> and
+                  <strong>SQL</strong> for validation.
+                </p>
+              </div>
+            </div>
+
+            <ul class="tag-list" aria-label="Technologies and methods used">
+              <li>Functional Testing</li>
+              <li>Regression Testing</li>
+              <li>AI Chatbot Testing</li>
+              <li>Intent Recognition</li>
+              <li>Defect Management</li>
+              <li>Python</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Featured Work</span>
+          <h2>Projects</h2>
+          <p class="section-desc">
+            Client-side AI decision support, NLP triage, graph-based interaction checking, and interactive financial analytics.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card reveal">
+            <div class="project-header">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                  <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path>
+                </svg>
+              </div>
+              <time class="period">June 2026 &ndash; October 2026</time>
+            </div>
+
+            <h3>MediPulse AI &ndash; Clinical Triage &amp; Drug Interaction Assistant</h3>
+            <p class="project-summary">
+              Client-side Clinical Decision Support System (CDSS) featuring an AI-based symptom checker, interactive
+              body map, real-time vital signs monitoring, and voice-enabled medical summaries.
+            </p>
+
+            <ul class="bullet-list">
+              <li>
+                Built a rule-based NLP engine to parse user-reported symptoms, identify intent, and flag potential
+                emergencies including heart attacks, strokes, and severe allergic reactions.
+              </li>
+              <li>
+                Implemented a graph-based drug interaction checker to detect drug conflicts, unsafe dosage
+                combinations, and elevated bleeding risks across multiple medications.
+              </li>
+              <li>
+                Integrated voice input and text-to-speech via the Web Speech API plus shareable medical summaries
+                for doctors.
+              </li>
+            </ul>
+
+            <ul class="tag-list" aria-label="MediPulse AI technologies">
+              <li>CDSS</li>
+              <li>Rule-Based NLP</li>
+              <li>Graph Algorithms</li>
+              <li>Web Speech API</li>
+              <li>Interactive Body Map</li>
+            </ul>
+
+            <div class="project-footer">
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="medipulse">
+                Architecture &amp; Details
+              </button>
+              <a
+                class="btn btn-sm btn-primary"
+                href="https://github.com/Nilay161101/Medical-Chatbot"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card reveal">
+            <div class="project-header">
+              <div class="project-icon project-icon-emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="20" x2="12" y2="10"></line>
+                  <line x1="18" y1="20" x2="18" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="16"></line>
+                </svg>
+              </div>
+              <time class="period">June 2026 &ndash; October 2026</time>
+            </div>
+
+            <h3>ApexExpense &ndash; Personal Finance &amp; Expense Tracker</h3>
+            <p class="project-summary">
+              Interactive personal finance analyzer combining synthetic transaction dataset processing, anomaly
+              detection, heuristic scoring, and responsive visual dashboards.
+            </p>
+
+            <ul class="bullet-list">
+              <li>
+                Applied trend analysis, anomaly detection, and heuristic-based scoring to highlight spending
+                patterns and unusual transaction activity.
+              </li>
+              <li>
+                Generated and preprocessed synthetic transaction datasets, supporting CSV/JSON files and client-side
+                persistence via LocalStorage.
+              </li>
+              <li>
+                Built responsive interactive visualizations with Chart.js, JavaScript event handling, and DOM
+                manipulation.
+              </li>
+            </ul>
+
+            <ul class="tag-list" aria-label="ApexExpense technologies">
+              <li>Chart.js</li>
+              <li>Anomaly Detection</li>
+              <li>Heuristic Scoring</li>
+              <li>CSV / JSON</li>
+              <li>LocalStorage</li>
+              <li>Responsive UI</li>
+            </ul>
+
+            <div class="project-footer">
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="apexexpense">
+                Architecture &amp; Details
+              </button>
+              <a
+                class="btn btn-sm btn-primary"
+                href="https://github.com/Nilay161101/expense-tracker-application"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Technical Toolkit</span>
+          <h2>Skills &amp; Technologies</h2>
+          <p class="section-desc">
+            Languages, data science libraries, development platforms, and testing methodologies used across projects and internships.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <h3>Web &amp; Core Languages</h3>
+            <ul class="skill-chips">
+              <li>Python</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3>Libraries &amp; Frameworks</h3>
+            <ul class="skill-chips">
+              <li>NumPy</li>
+              <li>Pandas</li>
+              <li>PyTorch</li>
+              <li>PyGame</li>
+              <li>Chart.js</li>
+              <li>Web Speech API</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3>Tools &amp; Platforms</h3>
+            <ul class="skill-chips">
+              <li>VS Code</li>
+              <li>Cursor</li>
+              <li>PyCharm</li>
+              <li>Swish</li>
+              <li>Linux</li>
+              <li>LocalStorage / JSON / CSV</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3>QA &amp; Domain Strengths</h3>
+            <ul class="skill-chips">
+              <li>Functional Testing</li>
+              <li>Regression Testing</li>
+              <li>AI Chatbot Validation</li>
+              <li>Defect Management</li>
+              <li>Anomaly Detection</li>
+              <li>Network Security</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="two-col-sections">
+          <div>
+            <div class="section-head reveal">
+              <span class="eyebrow">Academic Background</span>
+              <h2>Education</h2>
+            </div>
+
+            <div class="stack-list">
+              <article class="card edu-card reveal">
+                <div class="card-top">
+                  <div>
+                    <span class="badge badge-accent">Pursuing &bull; Scheduled Aug 2027</span>
+                    <h3>Master of Computer Applications (MCA)</h3>
+                    <p class="institution">Parul University &bull; Vadodara, Gujarat</p>
+                  </div>
+                </div>
+                <p class="coursework">
+                  <strong>Coursework:</strong> Artificial Intelligence, Mobile Application Development, Web Application
+                  Development, Data Structure and Algorithms, Data Communication And Networking
+                </p>
+              </article>
+
+              <article class="card edu-card reveal">
+                <div class="card-top">
+                  <div>
+                    <span class="badge">Completed Aug 2023</span>
+                    <h3>Bachelor of Computer Applications (BCA)</h3>
+                    <p class="institution">St. Xavier’s College &bull; Jaipur, Rajasthan</p>
+                  </div>
+                </div>
+                <p class="coursework">
+                  <strong>Coursework:</strong> Linux, Web Design And Multimedia, Database Management System, Object
+                  Oriented Programming
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div id="certifications">
+            <div class="section-head reveal">
+              <span class="eyebrow">Credentials</span>
+              <h2>Certifications &amp; Training</h2>
+            </div>
+
+            <div class="stack-list">
+              <article class="card cert-card reveal">
+                <div class="cert-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>ICSI CNSS Certified Network Security Specialist</h3>
+                  <p class="institution">International Cybersecurity Institute (ICSI)</p>
+                </div>
+              </article>
+
+              <article class="card cert-card reveal">
+                <div class="cert-icon cert-icon-sky" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Data Structures and Algorithms</h3>
+                  <p class="institution">SimpliLearn</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Get In Touch</span>
+          <h2>Contact Me</h2>
+          <p class="section-desc">
+            Open to software engineering, AI/ML, web development, and QA/SDET internships or full-time opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="card contact-item">
+              <div>
+                <span class="contact-label">Email</span>
+                <a class="contact-value" href="mailto:shrivastavanilay4@gmail.com">shrivastavanilay4@gmail.com</a>
+              </div>
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary copy-btn"
+                data-copy="shrivastavanilay4@gmail.com"
+                data-label="Email"
+              >
+                Copy
+              </button>
+            </div>
+
+            <div class="card contact-item">
+              <div>
+                <span class="contact-label">Phone / WhatsApp</span>
+                <a class="contact-value" href="tel:+918233374888">+91 8233374888</a>
+              </div>
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary copy-btn"
+                data-copy="+91 8233374888"
+                data-label="Phone number"
+              >
+                Copy
+              </button>
+            </div>
+
+            <div class="card contact-item">
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <a
+                  class="contact-value"
+                  href="https://www.linkedin.com/in/nilay-shrivastava-35b362222"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  linkedin.com/in/nilay-shrivastava-35b362222
+                </a>
+              </div>
+              <a
+                class="btn btn-sm btn-secondary"
+                href="https://www.linkedin.com/in/nilay-shrivastava-35b362222"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open
+              </a>
+            </div>
+
+            <div class="card contact-item">
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a
+                  class="contact-value"
+                  href="https://github.com/Nilay161101"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  github.com/Nilay161101
+                </a>
+              </div>
+              <a
+                class="btn btn-sm btn-secondary"
+                href="https://github.com/Nilay161101"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open
+              </a>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form">
+            <h3>Send a Quick Message</h3>
+            <p class="form-note">Opens your default email client pre-filled — works reliably on any device.</p>
+
+            <div class="field">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" autocomplete="name" required placeholder="Alex Rivera" />
+            </div>
+
+            <div class="field">
+              <label for="sender-subject">Subject</label>
+              <input
+                id="sender-subject"
+                name="subject"
+                type="text"
+                required
+                placeholder="Opportunity / Collaboration"
+              />
+            </div>
+
+            <div class="field">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Hi Nilay, I came across your portfolio..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Compose Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Nilay Shrivastava. Built for desktop, tablet, and mobile browsers.</p>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a href="https://github.com/Nilay161101" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/nilay-shrivastava-35b362222" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Native Project Details Modal -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <span class="badge badge-accent" id="dialog-period"></span>
+          <h3 id="dialog-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="dialog-close" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-body">
+        <p id="dialog-overview"></p>
+        <h4>Key Highlights</h4>
+        <ul class="bullet-list" id="dialog-highlights"></ul>
+        <h4>Technologies</h4>
+        <ul class="tag-list" id="dialog-tags"></ul>
+      </div>
+      <div class="dialog-footer">
+        <a class="btn btn-primary" id="dialog-github" href="#" target="_blank" rel="noopener noreferrer">
+          Open GitHub Repository
+        </a>
+        <button type="button" class="btn btn-secondary" id="dialog-dismiss">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
